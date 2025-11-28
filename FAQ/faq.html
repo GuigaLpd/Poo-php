@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FAQ interativo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Perguntas frequentes</h2>
+    <p>Encontre respostas rápidas para as dúvidas mais comuns</p>
+
+    <div class="search-box">
+      <input id="search" type="text" placeholder="Buscar perguntas..." />
+    </div>
+
+    <div class="filters" role="tablist" aria-label="filtros de categoria">
+      <button class="filter-btn active" data-filter="all">Todas</button>
+      <button class="filter-btn" data-filter="academico">Acadêmico</button>
+      <button class="filter-btn" data-filter="matricula">Matrícula</button>
+      <button class="filter-btn" data-filter="biblioteca">Biblioteca</button>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item" data-category="academico">
+        <span class="tag academico">Acadêmico</span>
+        <button class="question" aria-expanded="false">
+          Como faço para solicitar documentos acadêmicos?
+          <span class="arrow">⌄</span>
+        </button>
+        <div class="answer">Você pode solicitar documentos diretamente no portal do aluno ou na secretaria da instituição.</div>
+      </div>
+
+      <div class="faq-item" data-category="academico">
+        <span class="tag academico">Acadêmico</span>
+        <button class="question" aria-expanded="false">
+          Como consultar minhas notas e faltas?
+          <span class="arrow">⌄</span>
+        </button>
+        <div class="answer">Acesse o sistema acadêmico e entre na aba "desempenho" para visualizar notas e frequências.</div>
+      </div>
+
+      <div class="faq-item" data-category="academico">
+        <span class="tag academico">Acadêmico</span>
+        <button class="question" aria-expanded="false">
+          Qual o prazo para entrega de trabalhos de tcc?
+          <span class="arrow">⌄</span>
+        </button>
+        <div class="answer">Os prazos variam por curso, mas geralmente ocorrem no final do semestre. consulte o calendário oficial.</div>
+      </div>
+
+      <div class="faq-item" data-category="matricula">
+        <span class="tag matricula">Matrícula</span>
+        <button class="question" aria-expanded="false">
+          Como renovar minha matrícula?
+          <span class="arrow">⌄</span>
+        </button>
+        <div class="answer">A renovação é feita remotamente no portal do aluno, dentro do período informado pela instituição.</div>
+      </div>
+
+      <div class="faq-item" data-category="matricula">
+        <span class="tag matricula">Matrícula</span>
+        <button class="question" aria-expanded="false">
+          Quais documentos são necessários para matrícula?
+          <span class="arrow">⌄</span>
+        </button>
+        <div class="answer">Geralmente rg, cpf, comprovante de residência e histórico escolar.</div>
+      </div>
+
+      <div class="faq-item" data-category="biblioteca">
+        <span class="tag biblioteca">Biblioteca</span>
+        <button class="question" aria-expanded="false">
+          Como faço para emprestar livros da biblioteca?
+          <span class="arrow">⌄</span>
+        </button>
+        <div class="answer">Basta apresentar sua carteirinha estudantil no balcão de atendimento.</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

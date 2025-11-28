@@ -1,0 +1,82 @@
+.carrossel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 650px;
+    margin: 30px auto;
+    position: relative;
+    font-family: Arial, sans-serif;
+    gap: 10px;
+}
+
+.slides {
+    width: 100%;
+    text-align: center;
+}
+
+.slide {
+    display: none;
+    padding: 18px;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    font-size: 17px;
+    transition: opacity 0.5s ease;
+}
+
+.ativo {
+    display: block;
+}
+
+.cinza {
+    background-color: #bfbfbf;
+    color: #000000;
+}
+
+.amarelo {
+    background-color: #f1c40f;
+    color: #000000;
+}
+
+.laranja {
+    background-color: #e67e22;
+}
+
+.vermelho {
+    background-color: #c0392b;
+}
+
+.botao {
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 8px;
+    font-weight: bold;
+}
+
+.botao:hover {
+    transform: scale(1.2);
+}
+
+
+footer {
+    background-color: #202020;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-top: 50px;
+}
+
+.social-icons a {
+    margin: 0 8px;
+    font-size: 22px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.social-icons a:hover {
+    color: #a7a7a7;
+}
